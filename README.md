@@ -16,6 +16,6 @@ Extract to a new folder. Run offline-preview.bat with Java 11 or later. It compi
 Open Command Prompt in this project folder. With the existing Gradle 8.14.7 on PATH, run `gradle clean build --stacktrace`. Dependency is pinned to RuneLite 1.13.9 as in v0.1. Do not run the developer launcher on a live account.
 
 ## Remaining verification
-Confirm the item ID and varbit values in-game, including charge consumption, decay, equipment changes, world transitions, and native UI readiness. Confirm positioning in fixed and resizable modes. The plugin is disabled by default and requires Plugin Hub review. No guarantee of account safety before approval.
+Confirm the item ID and varbit values in-game, including charge consumption, decay, equipment changes, world transitions, and native UI readiness. Confirm positioning in fixed and resizable modes. The plugin is enabled by default when installed and requires Plugin Hub review. No guarantee of account safety before approval.
 
 Sources: user-supplied RuneLite VarbitID dump line 10935; https://oldschoolrunescape.org/items/rondache/ (reported 10-charge minimum, 20-charge cap); https://github.com/runelite/runelite/wiki/Plugin-Hub-Review ; https://oldschool.runescape.wiki/w/Rondache
