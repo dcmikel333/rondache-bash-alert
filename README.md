@@ -6,13 +6,15 @@ Rondache Bash Alert adds a lightweight, customizable visual indicator to your Ru
 
 ## Shield Bash Alert States
 
-| Not Ready | Ready | Fully Charged |
-| :---: | :---: | :---: |
-| ![Not ready — dimmed shield indicator](https://raw.githubusercontent.com/dcmikel333/rondache-bash-alert/main/docs/images/rondache-hud-not-ready.png) | ![Ready — pulsing gold shield indicator](https://raw.githubusercontent.com/dcmikel333/rondache-bash-alert/main/docs/images/rondache-hud-gold-ready.gif) | ![Fully charged — pulsing red shield indicator](https://raw.githubusercontent.com/dcmikel333/rondache-bash-alert/main/docs/images/rondache-hud-red-full.gif) |
-| **0–9 Charges** | **10–19 Charges** | **20 Charges** |
-| Dimmed indicator | Pulsing gold alert | Pulsing red alert |
+![Three side-by-side Rondache alert previews: gray not ready, gold ready, red fully charged](https://raw.githubusercontent.com/dcmikel333/rondache-bash-alert/main/docs/images/rondache-charge-states.png)
 
-*Overlay previews demonstrating the three charge states and suggested placement beneath the minimap. The alert graphics are rendered offline; these are not live gameplay captures.*
+**Left:** 0–9 charges — dimmed indicator.  
+**Middle:** 10–19 charges — gold pulsing alert.  
+**Right:** 20 charges — red pulsing alert.
+
+**Watch the animations:** [Gold ready alert](https://raw.githubusercontent.com/dcmikel333/rondache-bash-alert/main/docs/images/rondache-hud-gold-ready.gif) · [Red full-charge alert](https://raw.githubusercontent.com/dcmikel333/rondache-bash-alert/main/docs/images/rondache-hud-red-full.gif)
+
+*Overlay previews demonstrate the three charge states and suggested placement beneath the minimap. The alert graphics are rendered offline; these are not live gameplay captures.*
 
 ## Features
 
