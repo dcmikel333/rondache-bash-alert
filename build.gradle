@@ -1,0 +1,17 @@
+plugins { id 'java' }
+repositories {
+    maven { url = 'https://repo.runelite.net'; content { includeGroupByRegex('net\\.runelite.*') } }
+    mavenCentral()
+}
+dependencies {
+    compileOnly 'net.runelite:client:1.13.9'
+    testImplementation 'net.runelite:client:1.13.9'
+}
+group = 'com.rondachealert'
+version = '0.3.0'
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release.set(11) }
+tasks.register('run', JavaExec) {
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.rondachealert.DevLauncher'
+    args '--developer-mode', '--debug'
+}
