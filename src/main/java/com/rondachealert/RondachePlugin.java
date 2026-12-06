@@ -12,7 +12,7 @@ import net.runelite.client.plugins.Plugin;
 import net.runelite.client.plugins.PluginDescriptor;
 import net.runelite.client.ui.overlay.OverlayManager;
 
-@PluginDescriptor(name="Rondache Bash Alert", description="Read-only shield charge alert", tags={"shield", "rondache", "alert"}, enabledByDefault=false)
+@PluginDescriptor(name="Rondache Bash Alert", description="Read-only shield charge alert", tags={"shield", "rondache", "alert"})
 public class RondachePlugin extends Plugin {
     static final int RONDACHE_ID = 34719;
     @Inject private Client client;
