@@ -34,7 +34,8 @@ The alert indicates sufficient charges, not whether a particular target can be a
 | Setting | Description |
 | --- | --- |
 | **Pulse when ready** | Enable or disable the pulsing animation. |
-| **Show inactive indicator** | Display the dimmed shield indicator when Shield Bash is not ready. |
+| **Show inactive indicator** | Display the dimmed shield overlay when Shield Bash is not ready. Does not affect the infobox. |
+| **Show as infobox** | Replace the large overlay with a compact infobox showing the shield's charge count whenever the shield is equipped. Off by default. |
 
 **Make it your own:** Hold **Alt** and drag the indicator to your preferred location using RuneLite's native overlay controls. Exact positioning may depend on your client layout.
 
