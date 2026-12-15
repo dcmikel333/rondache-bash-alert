@@ -24,6 +24,7 @@ Rondache Bash Alert adds a lightweight, customizable visual indicator to your Ru
 - Pulses red when maximum charges are reached.
 - Automatically resets as charges are consumed after using Shield Bash.
 - Customizable overlay positioning.
+- Optional compact infobox that shows the current charge count instead of the overlay.
 - Optional pulsing animation.
 - Option to hide the inactive indicator.
 
@@ -34,7 +35,8 @@ The alert indicates sufficient charges, not whether a particular target can be a
 | Setting | Description |
 | --- | --- |
 | **Pulse when ready** | Enable or disable the pulsing animation. |
-| **Show inactive indicator** | Display the dimmed shield indicator when Shield Bash is not ready. |
+| **Show inactive indicator** | Display the dimmed shield overlay when Shield Bash is not ready. Does not affect the infobox. |
+| **Show as infobox** | Replace the large overlay with a compact infobox showing the shield's charge count whenever the shield is equipped. Off by default. |
 
 **Make it your own:** Hold **Alt** and drag the indicator to your preferred location using RuneLite's native overlay controls. Exact positioning may depend on your client layout.
 
